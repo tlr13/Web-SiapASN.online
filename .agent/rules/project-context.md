@@ -10,7 +10,7 @@ Setiap sesi AI/Antigravity baru yang membuka repository ini **wajib** mengikuti 
 
 2. **Kelola file referensi secara hybrid (GitHub + Google Drive):**
    - Jangan pernah commit file PDF/Office berukuran besar atau biner referensi ke Git.
-   - Unggah PDF referensi ke folder Google Drive `Antigravity-Context/Web-SiapASN.online` (ID: `1Aen6W3XWvD8MJ27JIxjbRZmqdejd_YAL`), catat URL/ID-nya di `docs/CONTEXT_INDEX.md`, dan simpan ringkasan pentingnya di `docs/context/`.
+   - Unggah PDF referensi ke folder Google Drive `Antigravity-Context/Web-SiapASN.online` (ID: `1IV17LvQ6dFgZNjhDFH-MYvHdnkL3wUCD`), catat URL/ID-nya di `docs/CONTEXT_INDEX.md`, dan simpan ringkasan pentingnya di `docs/context/`.
    - Jika perlu menyimpan salinan kerja lokal sementara, taruh hanya di `context-local/` (sudah masuk `.gitignore`).
 
 3. **Jaga kebersihan secret & keamanan repository:**

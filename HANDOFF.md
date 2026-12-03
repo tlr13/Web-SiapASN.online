@@ -3,12 +3,12 @@
 ## Metadata
 
 - **Project Name:** `Web-SiapASN.online`
-- **Last Updated (UTC):** `2026-12-03T02:55:51Z`
+- **Last Updated (UTC):** `2026-12-03T06:10:26Z`
 - **Active Branch:** `main`
-- **Latest Verified Commit SHA (sebelum commit handoff ini):** `7e0d975` (`7e0d975981e018fc0af1b52fb138f2ab073a5ea9` — `Create README.md`)
+- **Latest Verified Commit SHA (sebelum commit handoff ini):** `ba1f85c` (`ba1f85ce4110cd8f8716f952c7bfcd6b673cabad` — `chore(handoff): update progress, context index, and backup`)
 - **GitHub Remote:** https://github.com/tlr13/Web-SiapASN.online (visibilitas saat ini: `PUBLIC`)
-- **Google Drive Root Context:** https://drive.google.com/drive/folders/1exOz3rSHOuDFMqiBgiRG6gzqXEmakZID (`Antigravity-Context`)
-- **Google Drive Project Folder:** https://drive.google.com/drive/folders/1Aen6W3XWvD8MJ27JIxjbRZmqdejd_YAL (`Antigravity-Context/Web-SiapASN.online`)
+- **Google Drive Root Context:** https://drive.google.com/drive/folders/1hjo9jwfVvJGoAoH5eMMHkUw2RfzqY2OI (`Antigravity-Context`)
+- **Google Drive Project Folder:** https://drive.google.com/drive/folders/1IV17LvQ6dFgZNjhDFH-MYvHdnkL3wUCD (`Antigravity-Context/Web-SiapASN.online`)
 
 ---
 
@@ -20,10 +20,10 @@ Repository `Web-SiapASN.online` disiapkan untuk pengembangan aplikasi web **Siap
 
 ## Status Terakhir & Fitur yang Sudah Selesai
 
-- [x] Inspeksi repository Git (`main` tersinkronisasi dengan `origin/main` pada commit awal `7e0d975`).
-- [x] Pembuatan struktur folder Google Drive secara otomatis via `gdrive` CLI:
-  - Root: `Antigravity-Context` (`1exOz3rSHOuDFMqiBgiRG6gzqXEmakZID`)
-  - Project: `Antigravity-Context/Web-SiapASN.online` (`1Aen6W3XWvD8MJ27JIxjbRZmqdejd_YAL`)
+- [x] Inspeksi repository Git (`main` tersinkronisasi dengan `origin/main` pada commit `ba1f85c`).
+- [x] Pembuatan & migrasi struktur folder Google Drive pada akun Antigravity saat ini secara otomatis via `gdrive` CLI:
+  - Root: `Antigravity-Context` (`1hjo9jwfVvJGoAoH5eMMHkUw2RfzqY2OI`)
+  - Project: `Antigravity-Context/Web-SiapASN.online` (`1IV17LvQ6dFgZNjhDFH-MYvHdnkL3wUCD`)
 - [x] Pembuatan kerangka handoff & manajemen konteks dalam repository:
   - `HANDOFF.md`
   - `docs/CONTEXT_INDEX.md`
@@ -60,11 +60,11 @@ Repository `Web-SiapASN.online` disiapkan untuk pengembangan aplikasi web **Siap
 
 ## Langkah Berikutnya (Next Steps)
 
-1. **Lampirkan / unggah file PDF referensi project** pada sesi berikutnya, lalu jalankan unggah otomatis ke folder Google Drive `1Aen6W3XWvD8MJ27JIxjbRZmqdejd_YAL`, perbarui tabel di [`docs/CONTEXT_INDEX.md`](docs/CONTEXT_INDEX.md), dan ekstrak ringkasan spesifikasi utamanya ke `docs/context/`.
+1. **Lampirkan / unggah file PDF referensi project** pada sesi berikutnya, lalu jalankan unggah otomatis ke folder Google Drive `1IV17LvQ6dFgZNjhDFH-MYvHdnkL3wUCD`, perbarui tabel di [`docs/CONTEXT_INDEX.md`](docs/CONTEXT_INDEX.md), dan ekstrak ringkasan spesifikasi utamanya ke `docs/context/`.
 2. **Tinjau visibilitas repository GitHub** (`PUBLIC` vs `PRIVATE`) sesuai kebutuhan kerahasiaan project sebelum menyimpan spesifikasi bisnis atau kode privat.
 3. **Buat rencana arsitektur & implementasi awal** di `docs/plans/` berdasarkan spesifikasi dari PDF referensi (tech stack, struktur halaman, autentikasi, database, deployment).
 4. **Scaffold codebase aplikasi web** `Web-SiapASN.online` dan perbarui bagian *Cara Menjalankan & Menguji* di dokumen ini dengan perintah build/dev/test aktual.
-5. *(Opsional saat pindah akun Antigravity)* Jika ingin melanjutkan di akun Google lain, bagikan folder root `Antigravity-Context` (`1exOz3rSHOuDFMqiBgiRG6gzqXEmakZID`) ke email akun baru secara eksplisit (`writer`).
+5. *(Opsional saat pindah akun Antigravity)* Jika ingin melanjutkan di akun Google lain, bagikan folder root `Antigravity-Context` (`1hjo9jwfVvJGoAoH5eMMHkUw2RfzqY2OI`) ke email akun baru secara eksplisit (`writer`).
 
 ---
 
@@ -79,7 +79,7 @@ git log -n 5 --oneline
 
 # Cek status autentikasi & isi folder konteks di Google Drive
 gdrive auth status
-gdrive readonly ls 1Aen6W3XWvD8MJ27JIxjbRZmqdejd_YAL --max 100
+gdrive readonly ls 1IV17LvQ6dFgZNjhDFH-MYvHdnkL3wUCD --max 100
 ```
 
 ---
